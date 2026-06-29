@@ -1,0 +1,11 @@
+.next
+node_modules
+out
+output
+dist
+coverage
+.turbo
+.vercel
+*.log
+.env*
+.DS_Store
